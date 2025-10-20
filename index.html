@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watched Items Dashboard</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Watched Items</h1>
+    <div id="api-usage" class="api-usage"></div>
+  </header>
+
+  <main class="app-main">
+    <section class="controls">
+      <button id="toggle-polling">Pause Polling</button>
+      <div id="status" class="status">Initializing…</div>
+    </section>
+
+    <section>
+      <h2>Items</h2>
+      <div id="items" class="items"></div>
+    </section>
+
+    <section>
+      <h2>Errors</h2>
+      <div id="errors" class="errors"></div>
+    </section>
+  </main>
+
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
