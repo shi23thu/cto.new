@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Offline • SteamDT</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans,
+          Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: #0b1020;
+        color: #e6edf3;
+        display: grid;
+        place-items: center;
+        min-height: 100dvh;
+        text-align: center;
+      }
+      .card {
+        max-width: 600px;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 12px;
+        padding: 1.25rem;
+      }
+      a { color: #6bb3ff; }
+    </style>
+  </head>
+  <body>
+    <div class="card" role="region" aria-labelledby="offline-title">
+      <h1 id="offline-title">You’re offline</h1>
+      <p>We couldn’t load the requested page without a network connection.</p>
+      <p>When you’re back online, try reloading this page.</p>
+      <p>
+        Go back to <a href="/">home</a>
+      </p>
+    </div>
+  </body>
+</html>

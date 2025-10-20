@@ -1,0 +1,23 @@
+{
+  "name": "steamdt-pwa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal accessible PWA shell with service worker, manifest, and deployment docs for Vercel.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "serve -l 3000 .",
+    "start": "serve -l 3000 .",
+    "lint": "eslint . --ext .js,.mjs,.cjs --max-warnings 0",
+    "lint:fix": "eslint . --ext .js,.mjs,.cjs --fix"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-n": "^17.10.3",
+    "eslint-plugin-promise": "^6.2.0",
+    "prettier": "^3.3.3",
+    "serve": "^14.2.3"
+  }
+}
